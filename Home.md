@@ -1,4 +1,5 @@
-Welcome to the e-kiosk wiki! Links on blockchain
+Welcome to the e-kiosk wiki! 
+<br>Links on blockchain
 <br>https://www.youtube.com/watch?v=4nOfHpOFhN8
 <br>https://developer.ibm.com/clouddataservices/2016/05/19/block-chain-technology-smart-contracts-and-ethereum/
 <br>http://www.coindesk.com/bitcoin-the-trust-anchor-in-a-sea-of-blockchains/
